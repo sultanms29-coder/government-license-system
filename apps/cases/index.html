@@ -3180,6 +3180,6 @@ function scan(){for(const g of document.querySelectorAll('input[type=date]')){le
 let pending=false;function schedule(){if(pending)return;pending=true;requestAnimationFrame(()=>{pending=false;scan();});}new MutationObserver(schedule).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['disabled','readonly','value']});document.addEventListener('focusin',schedule);schedule();
 })();
 </script><script src="../../assets/cases-v31.js?v=28.23.3"></script>
-<script src="../../assets/scc-cheer-v33.js?v=28.28.1" defer></script><script src="../../assets/scc-mobile-polish.js?v=28.23.5" defer></script>
-<script src="../../assets/scc-home-button.js?v=28.28.1" defer></script></body>
+<script src="../../assets/scc-cheer-v33.js?v=28.29.2" defer></script><script src="../../assets/scc-mobile-polish.js?v=28.23.5" defer></script>
+<script src="../../assets/scc-home-button.js?v=28.29.2" defer></script></body>
 </html>
